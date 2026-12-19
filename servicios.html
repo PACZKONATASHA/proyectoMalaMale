@@ -153,6 +153,16 @@
         .flatpickr-day.nextMonthDay {
             color: #ccc !important;
         }
+        
+        /* Días cerrados (domingos y días pasados): en gris, sin tachado ni efecto al pasar el mouse */
+        .flatpickr-day.flatpickr-disabled,
+        .flatpickr-day.flatpickr-disabled:hover {
+            color: #ccc !important;
+            background: transparent !important;
+            border-color: transparent !important;
+            text-decoration: none !important;
+            cursor: default !important;
+        }
 
         /* Flatpickr Time Picker Dorado */
         .flatpickr-time {
@@ -1050,6 +1060,12 @@
             background: #d4af37;
             color: #fff;
         }
+        
+        .hora-aviso-tarjeta {
+            padding: 12px 15px;
+            text-align: center;
+            color: #666;
+        }
     </style>
 </head>
 <body>
@@ -1148,17 +1164,7 @@
                         <div class="hora-selector-tarjeta">
                             <input type="text" class="input-hora-display" placeholder="Seleccionar hora" readonly>
                             <input type="hidden" class="input-hora">
-                            <div class="hora-opciones-tarjeta">
-                                <div class="hora-opcion-tarjeta" data-hora="09:00">09:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="10:00">10:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="11:00">11:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="12:00">12:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="14:00">14:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="15:00">15:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="16:00">16:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="17:00">17:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="18:00">18:00</div>
-                            </div>
+                            <div class="hora-opciones-tarjeta"></div>
                         </div>
                     </div>
                     <div class="form-group">
@@ -1222,17 +1228,7 @@
                         <div class="hora-selector-tarjeta">
                             <input type="text" class="input-hora-display" placeholder="Seleccionar hora" readonly>
                             <input type="hidden" class="input-hora">
-                            <div class="hora-opciones-tarjeta">
-                                <div class="hora-opcion-tarjeta" data-hora="09:00">09:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="10:00">10:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="11:00">11:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="12:00">12:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="14:00">14:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="15:00">15:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="16:00">16:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="17:00">17:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="18:00">18:00</div>
-                            </div>
+                            <div class="hora-opciones-tarjeta"></div>
                         </div>
                     </div>
                     <div class="form-group">
@@ -1295,17 +1291,7 @@
                         <div class="hora-selector-tarjeta">
                             <input type="text" class="input-hora-display" placeholder="Seleccionar hora" readonly>
                             <input type="hidden" class="input-hora">
-                            <div class="hora-opciones-tarjeta">
-                                <div class="hora-opcion-tarjeta" data-hora="09:00">09:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="10:00">10:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="11:00">11:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="12:00">12:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="14:00">14:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="15:00">15:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="16:00">16:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="17:00">17:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="18:00">18:00</div>
-                            </div>
+                            <div class="hora-opciones-tarjeta"></div>
                         </div>
                     </div>
                     <div class="form-group">
@@ -1369,17 +1355,7 @@
                         <div class="hora-selector-tarjeta">
                             <input type="text" class="input-hora-display" placeholder="Seleccionar hora" readonly>
                             <input type="hidden" class="input-hora">
-                            <div class="hora-opciones-tarjeta">
-                                <div class="hora-opcion-tarjeta" data-hora="09:00">09:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="10:00">10:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="11:00">11:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="12:00">12:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="14:00">14:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="15:00">15:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="16:00">16:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="17:00">17:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="18:00">18:00</div>
-                            </div>
+                            <div class="hora-opciones-tarjeta"></div>
                         </div>
                     </div>
                     <div class="form-group">
@@ -1442,17 +1418,7 @@
                         <div class="hora-selector-tarjeta">
                             <input type="text" class="input-hora-display" placeholder="Seleccionar hora" readonly>
                             <input type="hidden" class="input-hora">
-                            <div class="hora-opciones-tarjeta">
-                                <div class="hora-opcion-tarjeta" data-hora="09:00">09:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="10:00">10:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="11:00">11:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="12:00">12:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="14:00">14:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="15:00">15:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="16:00">16:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="17:00">17:00</div>
-                                <div class="hora-opcion-tarjeta" data-hora="18:00">18:00</div>
-                            </div>
+                            <div class="hora-opciones-tarjeta"></div>
                         </div>
                     </div>
                     <div class="form-group">
@@ -1612,6 +1578,39 @@
 
     <!-- Script del Sistema de Reservas con Formularios Integrados -->
     <script>
+        // Horarios de atención: deben coincidir con los del footer.
+        // Clave = día de la semana (0 = domingo). El día que no figura está cerrado.
+        const HORARIOS = {
+            1: { abre: 9, cierra: 20 },
+            2: { abre: 9, cierra: 20 },
+            3: { abre: 9, cierra: 20 },
+            4: { abre: 9, cierra: 20 },
+            5: { abre: 9, cierra: 20 },
+            6: { abre: 9, cierra: 18 }
+        };
+        
+        // Turnos de una fecha, cada una hora. El último es una hora antes del cierre.
+        // Si la fecha es hoy, no incluye las horas que ya pasaron.
+        function horasDisponibles(fecha) {
+            const horario = HORARIOS[fecha.getDay()];
+            if (!horario) return [];
+            
+            const ahora = new Date();
+            const esHoy = fecha.toDateString() === ahora.toDateString();
+            const horas = [];
+            for (let h = horario.abre; h < horario.cierra; h++) {
+                if (esHoy && h <= ahora.getHours()) continue;
+                horas.push(String(h).padStart(2, '0') + ':00');
+            }
+            return horas;
+        }
+        
+        // Fecha elegida en el calendario de una tarjeta (undefined si no hay)
+        function fechaElegida(formulario) {
+            const calendario = formulario.querySelector('.input-fecha')._flatpickr;
+            return calendario ? calendario.selectedDates[0] : undefined;
+        }
+        
         // Mostrar/ocultar formulario en tarjeta
         function toggleFormulario(servicio) {
             // Cerrar todos los formularios abiertos
@@ -1664,6 +1663,11 @@
                 alert('Por favor seleccioná una hora');
                 return;
             }
+            const fechaTurno = fechaElegida(formulario);
+            if (!fechaTurno || !horasDisponibles(fechaTurno).includes(hora)) {
+                alert('Ese horario ya no está disponible. Por favor elegí otra fecha u hora.');
+                return;
+            }
             
             let mensaje = `¡Hola! Quiero reservar un turno:\n\n`;
             mensaje += `📋 *Servicio:* ${servicioNombre}\n`;
@@ -1686,7 +1690,19 @@
                 const display = selector.querySelector('.input-hora-display');
                 const hidden = selector.querySelector('.input-hora');
                 const opciones = selector.querySelector('.hora-opciones-tarjeta');
-                const items = selector.querySelectorAll('.hora-opcion-tarjeta');
+                const formulario = selector.closest('.formulario-tarjeta');
+                
+                // Arma la lista de horas según la fecha elegida
+                function mostrarHoras() {
+                    const fecha = fechaElegida(formulario);
+                    if (!fecha) {
+                        opciones.innerHTML = '<div class="hora-aviso-tarjeta">Primero elegí una fecha</div>';
+                        return;
+                    }
+                    opciones.innerHTML = horasDisponibles(fecha).map(hora =>
+                        `<div class="hora-opcion-tarjeta${hora === hidden.value ? ' seleccionada' : ''}" data-hora="${hora}">${hora}</div>`
+                    ).join('');
+                }
                 
                 display.addEventListener('click', function(e) {
                     e.stopPropagation();
@@ -1694,18 +1710,19 @@
                     document.querySelectorAll('.hora-opciones-tarjeta').forEach(o => {
                         if (o !== opciones) o.classList.remove('activo');
                     });
+                    mostrarHoras();
                     opciones.classList.toggle('activo');
+                    // Abrir la lista en la hora elegida, o desde el principio si no hay
+                    const elegida = opciones.querySelector('.seleccionada');
+                    opciones.scrollTop = elegida ? elegida.offsetTop : 0;
                 });
                 
-                items.forEach(item => {
-                    item.addEventListener('click', function() {
-                        const hora = this.dataset.hora;
-                        display.value = hora;
-                        hidden.value = hora;
-                        items.forEach(i => i.classList.remove('seleccionada'));
-                        this.classList.add('seleccionada');
-                        opciones.classList.remove('activo');
-                    });
+                opciones.addEventListener('click', function(e) {
+                    const item = e.target.closest('.hora-opcion-tarjeta');
+                    if (!item) return;
+                    display.value = item.dataset.hora;
+                    hidden.value = item.dataset.hora;
+                    opciones.classList.remove('activo');
                 });
             });
             
@@ -1725,7 +1742,18 @@
                         locale: 'es',
                         dateFormat: 'd/m/Y',
                         minDate: 'today',
-                        disableMobile: true
+                        disableMobile: true,
+                        // Bloquea los días sin turnos: domingos, y hoy si ya no quedan horas
+                        disable: [fecha => horasDisponibles(fecha).length === 0],
+                        onChange: function(fechas) {
+                            // Si la hora elegida no existe en la nueva fecha, se borra
+                            const formulario = input.closest('.formulario-tarjeta');
+                            const hidden = formulario.querySelector('.input-hora');
+                            if (!fechas[0] || !horasDisponibles(fechas[0]).includes(hidden.value)) {
+                                hidden.value = '';
+                                formulario.querySelector('.input-hora-display').value = '';
+                            }
+                        }
                     });
                 });
             }
